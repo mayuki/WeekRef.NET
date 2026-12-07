@@ -6,8 +6,140 @@
 		<description>.NET 関連の情報をほぼ週刊配信</description>
 		<copyright>Copyright © Mayuki Sawatari &lt;mayuki@misuzilla.org&gt;</copyright>
 		<managingEditor>Mayuki Sawatari</managingEditor>
-		<pubDate>Fri, 27 Nov 2026 08:38:33 GMT</pubDate>
-		<lastBuildDate>Fri, 27 Nov 2026 08:38:33 GMT</lastBuildDate>
+		<pubDate>Mon, 07 Dec 2026 08:23:43 GMT</pubDate>
+		<lastBuildDate>Mon, 07 Dec 2026 08:23:43 GMT</lastBuildDate>
+		<item>
+			<title>2026-12-07: MessagePack-CSharp v4.0.0, SqlClient Data Provider for SQL Server v8.0.0</title>
+			<link>https://weekref.net/2026/12/07/updates</link>
+			<description>.NET 関連の情報をほぼ週刊配信</description>
+			<author>Mayuki Sawatari</author>
+			<enclosure url="https://weekref.net/img/logo.png" length="0" type="image" />
+			<guid>https://weekref.net/2026/12/07/updates</guid>
+			<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;!--
+# yyyy-MM-dd
+## 主なトピックス
+## ヘッドライン
+## アーティクル、スライドなど
+## ライブラリ、リポジトリ、ツールなど
+## サイト、ドキュメントなど
+### ツイート
+## Deep Dive
+--&gt;
+&lt;h2 id="section"&gt;トピックス&lt;/h2&gt;
+&lt;h3 id="release-v4.0.0-cysharpmessagepack-csharp"&gt;Release v4.0.0 · Cysharp/MessagePack-CSharp&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.0.0"&gt;https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.0.0&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="release-stable-release-v8.0.0-dotnetsqlclient"&gt;Release Stable Release v8.0.0 · dotnet/SqlClient&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://github.com/dotnet/SqlClient/releases/tag/v8.0.0"&gt;https://github.com/dotnet/SqlClient/releases/tag/v8.0.0&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="section-1"&gt;リリース&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/CommunityToolkit/Aspire"&gt;CommunityToolkit/Aspire&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/CommunityToolkit/Aspire/releases/tag/v17.0.0"&gt;v17.0.0&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/CommunityToolkit/Windows"&gt;CommunityToolkit/Windows&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/CommunityToolkit/Windows/releases/tag/8.3.261203"&gt;8.3.261203&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp"&gt;Cysharp/MessagePack-CSharp&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/Cysharp/MessagePack-CSharp/releases/tag/v4.0.0"&gt;v4.0.0&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/dotnet/SqlClient"&gt;dotnet/SqlClient&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/dotnet/SqlClient/releases/tag/v8.0.0"&gt;v8.0.0&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/mysql-net/MySqlConnector"&gt;mysql-net/MySqlConnector&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/mysql-net/MySqlConnector/releases/tag/3.0.0"&gt;3.0.0&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="section-2"&gt;アーティクル、スライドなど&lt;/h2&gt;
+&lt;h3 id="visual-studio-codecwindowsformai-qiita"&gt;Visual Studio CodeでC#のWindowsFormに文字花火（っぽいの）を打ち上げてみる（AIコーディング） - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/mylifewithviolin/items/e518d0c0c045fa01951d"&gt;https://qiita.com/mylifewithviolin/items/e518d0c0c045fa01951d&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="skiasharp-4cskfontpng-qiita"&gt;SkiaSharp 4の文字描画をC#で試す：SKFontでPNGを作る - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/maki_s/items/e87ee9c50f279aad7c62"&gt;https://qiita.com/maki_s/items/e87ee9c50f279aad7c62&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-datetimestopwatchtimer-qiita"&gt;【C#】時間を扱うならどれ使う？ DateTime・Stopwatch・Timerの意外な違い - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/Sakecha/items/cd79ce83e9be8cd87a6b"&gt;https://qiita.com/Sakecha/items/cd79ce83e9be8cd87a6b&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="qiita"&gt;1時間のマウス操作が何メートルなのか計測してみた - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/ishi720/items/b60ca0b7e4d71747bde7"&gt;https://qiita.com/ishi720/items/b60ca0b7e4d71747bde7&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="make-your-next-learning-decision-count-with-pluralsight-visual-studio-blog"&gt;Make your next learning decision count with Pluralsight - Visual Studio Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/"&gt;https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="asp.net-core-blazor-agent-skills"&gt;ASP.NET Core Blazor 公式 Agent Skills を使おう！&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/microsoft/articles/aspnetcore-blazor-dotnet-skills"&gt;https://zenn.dev/microsoft/articles/aspnetcore-blazor-dotnet-skills&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="vb.net.vbprojsdk-qiita"&gt;【VB.NET】.vbprojをSDK形式にしよう - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/udoP_/items/83a14d730690f7ff8419"&gt;https://qiita.com/udoP_/items/83a14d730690f7ff8419&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="cpipereader-qiita"&gt;【C#】PipeReaderのつかいかた - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/udoP_/items/135d3ba16ae5cf6a2c3c"&gt;https://qiita.com/udoP_/items/135d3ba16ae5cf6a2c3c&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="liberntwine-10wine-11.net-10wpfgui-qiita"&gt;LiberNT・Wine 10・Wine 11で.NET 10とWPFのGUIテスト環境を検証した話 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/loach/items/9ea4c0c181a80b2685f4"&gt;https://qiita.com/loach/items/9ea4c0c181a80b2685f4&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="unitycoreclr-c-14.net-10"&gt;Unity：CoreCLR が来るので、C# 14 / .NET 10 までに増えた機能をおさらいする&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/ruccho/articles/unity-coreclr-features"&gt;https://zenn.dev/ruccho/articles/unity-coreclr-features&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="net-11"&gt;正式リリースされた.NET 11を触ってみる&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/wkznyt/articles/3767bf98ad847c"&gt;https://zenn.dev/wkznyt/articles/3767bf98ad847c&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="qiita-1"&gt;「機能は全部入り、コードは短く」── 自分のための部品箱が、社内のローコードフレームワークになるまで - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/ns_masas/items/6c16ee39bd7108ca4c1f"&gt;https://qiita.com/ns_masas/items/6c16ee39bd7108ca4c1f&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="net-qiita"&gt;.NET移行を「一度きりの作業」で終わらせない - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/karuakun/items/e565b1eab9398fba8fcc"&gt;https://qiita.com/karuakun/items/e565b1eab9398fba8fcc&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c.net-qiita"&gt;それと貴様はひとつC#/.NET に対して大きな誤解をしている - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0"&gt;https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="build-for-whats-next-a-new-compatibility-model-for-visual-studio-extensions-visual-studio-blog"&gt;Build for What’s Next: A New Compatibility Model for Visual Studio Extensions - Visual Studio Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/"&gt;https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="os-qiita"&gt;各言語のメモリ安全性の整理とOSが提供する保険的対策がどこまで使えるか検証する - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9"&gt;https://qiita.com/segfo/items/8f1b2aca00bb5ff4e7b9&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="netci-fastrelatedfull-qiita"&gt;.NETプロジェクトでCI・テストを段階化する ― Fast・Related・Fullの使い分け - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/loach/items/ddfc65735cb063a4636e"&gt;https://qiita.com/loach/items/ddfc65735cb063a4636e&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="blazor"&gt;Blazorのパラメータの型と子コンポーネントの再レンダリングの備忘録&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/wkznyt/articles/5ed4dfec32c5f8"&gt;https://zenn.dev/wkznyt/articles/5ed4dfec32c5f8&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="build-a.net-decision-agent-with-microsoft-agent-framework-and-foundry.net-blog"&gt;Build a .NET decision agent with Microsoft Agent Framework and Foundry - .NET Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/"&gt;https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="customize-visual-studio-with-our-latest-settings-updates-visual-studio-blog"&gt;Customize Visual Studio with our latest settings updates! - Visual Studio Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/"&gt;https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="rust.net-qiita"&gt;ないならば、作ってしまおう、デバッガー &lt;sub&gt;デバッグエンジン編&lt;/sub&gt; Rust で .NET のデバッガーを作り直す - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/takahino/items/d8cd20cc0717bd8cc3fc"&gt;https://qiita.com/takahino/items/d8cd20cc0717bd8cc3fc&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="vs-code-x86-c-vs-code-qiita"&gt;ないならば、作ってしまおう、デバッガー &lt;sub&gt;VS Code 拡張編&lt;/sub&gt; x86 の C# を VS Code で止める - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/takahino/items/36ca9f55bd4dc472147e"&gt;https://qiita.com/takahino/items/36ca9f55bd4dc472147e&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="nuget-obfuscar"&gt;NuGet パッケージの生成時、Obfuscar を使ってアセンブリが難読化されるようにする&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/j_sakamoto/articles/20dde0d41306ee"&gt;https://zenn.dev/j_sakamoto/articles/20dde0d41306ee&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-windows-wasapi.net-10-native-aot-qiita"&gt;C# で Windows のアプリ別オーディオルーティングを実装する ― WASAPI と .NET 10 Native AOT による個人開発 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/dafeiyu/items/27d4101979d2f7812edc"&gt;https://qiita.com/dafeiyu/items/27d4101979d2f7812edc&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="release-3.5.0-seredisstackexchange.redis"&gt;Release 3.5.0 · seredis/StackExchange.Redis&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://github.com/seredis/StackExchange.Redis/releases/tag/3.5.0"&gt;https://github.com/seredis/StackExchange.Redis/releases/tag/3.5.0&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="qiita-2"&gt;実装ごとに、同じ日付が例外・慶応・明治・西暦の4通り。和暦変換の境界値テスト表【保存版】 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/kaga-yasumitsu/items/914db7b9a8b3798f900c"&gt;https://qiita.com/kaga-yasumitsu/items/914db7b9a8b3798f900c&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="from-string.split-to-avx-512-processing-1-billion-rows-in-14.2-seconds-with-c"&gt;From String.Split to AVX-512: Processing 1 Billion Rows in 14.2 Seconds with C#&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://medium.com/&amp;#64;tolgayildiz91/from-string-split-to-avx-512-processing-1-billion-rows-in-14-2-seconds-with-c-3310d95023a6"&gt;https://medium.com/&amp;#64;tolgayildiz91/from-string-split-to-avx-512-processing-1-billion-rows-in-14-2-seconds-with-c-3310d95023a6&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-15-unpacked-collection-expressions-finally-take-arguments"&gt;C# 15 Unpacked: Collection Expressions Finally Take Arguments&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm"&gt;https://dev.to/georgekobaidze/c-15-unpacked-collection-expressions-finally-take-arguments-47mm&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-15-unpacked-popping-the-hood-on-labeled-loops-and-finding-no-labels-at-all"&gt;C# 15 Unpacked: Popping the Hood on Labeled Loops and Finding No Labels at All&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-labeled-loops-and-finding-no-labels-at-all-4ci0"&gt;https://dev.to/georgekobaidze/c-15-unpacked-popping-the-hood-on-labeled-loops-and-finding-no-labels-at-all-4ci0&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="curbing-ai-coded-c-and-f-slop-with.net-slopwatch"&gt;Curbing AI-Coded C# and F# Slop with .NET Slopwatch&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://aaronstannard.com/dotnet-slopwatch/"&gt;https://aaronstannard.com/dotnet-slopwatch/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="netloggermessage-class"&gt;【.NET】[LoggerMessage]によるログメソッドは class にて実装する必要がある&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/prozolic/articles/69a03cdb8501fa"&gt;https://zenn.dev/prozolic/articles/69a03cdb8501fa&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="unity-7.0-alpha-c-yucchiys-note"&gt;Unity 7.0 Alpha の C# 開発環境を試す | Yucchiy's Note&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://blog.yucchiy.com/2026/12/unity7-alpha-csharp-dev-environment"&gt;https://blog.yucchiy.com/2026/12/unity7-alpha-csharp-dev-environment&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-15.net-11"&gt;C# 15 / .NET 11 の新機能&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11"&gt;https://speakerdeck.com/nenonaninu/dotnet-lab-csharp15-dotnet11&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="cc-15.net-11"&gt;【C#】C# 15 / .NET 11 の新機能 - ねののお庭。&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://blog.neno.dev/entry/2026/11/30/130558"&gt;https://blog.neno.dev/entry/2026/11/30/130558&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-15-closed"&gt;トランプを C# 15 の closed クラスで書いてみた&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://speakerdeck.com/panda728/closed-to-null-dot-union2"&gt;https://speakerdeck.com/panda728/closed-to-null-dot-union2&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="section-3"&gt;ツイート&lt;/h3&gt;
+&lt;!-- https://x.com/isaacrlevin/status/2128493861026648094?s=12 --&gt;
+&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;Compile C# to tiny native programs: 12 KB hello world on Linux, no runtime, no GC. Keep C# 15&amp;#39;s syntax, generics, spans—all as native code. Runs on Linux, macOS, Windows, WASM, UEFI, even Commodore 64! &lt;a href="https://x.com/hashtag/CSharp?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#CSharp&lt;/a&gt; &lt;a href="https://t.co/Q2iu7GSy8t"&gt;https://t.co/Q2iu7GSy8t&lt;/a&gt;&lt;/p&gt;&amp;mdash; Isaac Levin (&amp;#64;isaacrlevin) &lt;a href="https://x.com/isaacrlevin/status/2128493861026648094?ref_src=twsrc%5Etfw"&gt;December 3, 2026&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
+&lt;!-- https://x.com/_kzr/status/2126124715597234370?a=67wNdDIJClthz2eUfjw&amp;s=12 --&gt;
+&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;&amp;gt; Unity 7.0 alpha 22, is now publicly available in the hub!&lt;br&gt;&amp;gt; INCLUDING .NET 10 and C#14!!!&lt;a href="https://t.co/l2TIWddEaZ"&gt;https://t.co/l2TIWddEaZ&lt;/a&gt;&lt;/p&gt;&amp;mdash; Keijiro Takahashi (&amp;#64;_kzr) &lt;a href="https://x.com/_kzr/status/2126124715597234370?ref_src=twsrc%5Etfw"&gt;November 27, 2026&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
+</content:encoded>
+			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
+		</item>
 		<item>
 			<title>2026-11-27: Npgsql 11.0, DocumentExtractionClient, Visual Studio November Update</title>
 			<link>https://weekref.net/2026/11/27/updates</link>
@@ -1019,95 +1151,6 @@ Studio Code や各種言語/ランタイムなどがインストールされた�
 &lt;!-- https://x.com/madskristensen/status/2095927585435963639?s=12&amp;t=ggvrrZ7oLogHyNoIGNgjbw --&gt;
 &lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;A short while back, I asked what kind of tweaks and updates you&amp;#39;d like to see in Visual Studio. This is one of those that just landed. &lt;a href="https://t.co/2sjhExchZy"&gt;pic.twitter.com/2sjhExchZy&lt;/a&gt;&lt;/p&gt;&amp;mdash; Mads Kristensen (&amp;#64;madskristensen) &lt;a href="https://x.com/madskristensen/status/2095927585435963639?ref_src=twsrc%5Etfw"&gt;September 4, 2026&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
-</content:encoded>
-			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
-		</item>
-		<item>
-			<title>2026-09-03: Hot Reload for Avalonia, WinUI OSS Phase 4</title>
-			<link>https://weekref.net/2026/09/03/updates</link>
-			<description>.NET 関連の情報をほぼ週刊配信</description>
-			<author>Mayuki Sawatari</author>
-			<enclosure url="https://weekref.net/img/logo.png" length="0" type="image" />
-			<guid>https://weekref.net/2026/09/03/updates</guid>
-			<pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;!--
-# yyyy-MM-dd
-## 主なトピックス
-## ヘッドライン
-## アーティクル、スライドなど
-## ライブラリ、リポジトリ、ツールなど
-## サイト、ドキュメントなど
-### ツイート
-## Deep Dive
---&gt;
-&lt;h2 id="section"&gt;トピックス&lt;/h2&gt;
-&lt;h3 id="hot-reload-for-avalonia-avalonia-ui-blog"&gt;Hot Reload for Avalonia - Avalonia UI Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://avaloniaui.net/blog/hot-reload-ga"&gt;https://avaloniaui.net/blog/hot-reload-ga&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Avalonia のホットリロードが GA となった。&lt;/p&gt;
-&lt;p&gt;Avalonia のホットリロードは XAML (.axaml) と C# コードの両方のホットリロードをサポートし、.NET のホットリロードをベースとすることで iOS/Android のようなプラットフォームもサポートしている。&lt;/p&gt;
-&lt;p&gt;パッケージの利用には Plus、Pro または Enterprise のライセンスが必要となる。&lt;/p&gt;
-&lt;h3 id="phase-4-update-winui-development-is-now-happening-on-github-winui-oss-update-phased-rollout-toward-open-collaboration-microsoftmicrosoft-ui-xaml-discussion-10700"&gt;Phase 4 update: WinUI development is now happening on GitHub - 🚀 WinUI OSS Update: Phased Rollout Toward Open Collaboration ・ microsoft/microsoft-ui-xaml ・ Discussion #10700&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://github.com/microsoft/microsoft-ui-xaml/discussions/10700#discussioncomment-18176899"&gt;https://github.com/microsoft/microsoft-ui-xaml/discussions/10700#discussioncomment-18176899&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;WinUI の OSS 化プロジェクトの最後のフェーズ 4 が完了となり、WinUI の開発は GitHub 上で行われることになった。&lt;/p&gt;
-&lt;h3 id="the-story-of-vs-code-official-trailer"&gt;The Story of VS Code | Official Trailer&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=C0JzpWmu-j0"&gt;https://www.youtube.com/watch?v=C0JzpWmu-j0&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Visual Studio Code のストーリームービー (VSCodeの物語) のトレイラー動画が公開された。&lt;/p&gt;
-&lt;p&gt;本編は9月5日 (土) 午前0時 (日本時間)に公開される予定となっている。&lt;/p&gt;
-&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/C0JzpWmu-j0?si=HSsGkCgTpy92NJ26" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
-&lt;h2 id="section-1"&gt;アーティクル、スライドなど&lt;/h2&gt;
-&lt;h3 id="stop-alt-tabbing-into-the-wrong-visual-studio-visual-studio-blog"&gt;Stop alt-tabbing into the wrong Visual Studio - Visual Studio Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/stop-alt-tabbing-into-the-wrong-visual-studio/"&gt;https://devblogs.microsoft.com/visualstudio/stop-alt-tabbing-into-the-wrong-visual-studio/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Visual Studio 2026 のソリューションごとにテーマカラーを設定する方法についての紹介。&lt;/p&gt;
-&lt;p&gt;ソリューションごとにテーマカラーを設定することで、Alt+Tab で間違ったインスタンスを選択したりすることを防ぐといった使い方ができる。&lt;/p&gt;
-&lt;h3 id="today-i-will.review-github-prs-visual-studio-blog"&gt;Today I will... review GitHub PRs - Visual Studio Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/today-i-will-review-github-prs/"&gt;https://devblogs.microsoft.com/visualstudio/today-i-will-review-github-prs/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Visual Studio 2026 の GitHub Pull Request のレビュー機能についての紹介。&lt;/p&gt;
-&lt;h3 id="the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system.text.json-exploring-the.net-11-preview-part-7"&gt;The pain of serializing unions and closed class hierarchies with System.Text.Json: Exploring the .NET 11 preview - Part 7&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/"&gt;https://andrewlock.net/exploring-the-dotnet-11-preview-7-the-pain-of-serializing-unions-and-closed-class-hierarchies-with-system-text-json/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 11 Preview 7 での System.Text.Json における Union 型やクローズドクラス階層のシリアライズの問題について。&lt;/p&gt;
-&lt;h3 id="net-10-blazor-assets-fingerprinting-qiita"&gt;.NET 10 / Blazor テンプレートで確認した &amp;#64;Assets と Fingerprinting（静的ファイルの自動キャッシュバスティング） - Qiita&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://qiita.com/af-dev-hub/items/7a40450dab0c5ea7cc74"&gt;https://qiita.com/af-dev-hub/items/7a40450dab0c5ea7cc74&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 10 の Blazor　テンプレートでの静的ファイルのキャッシュバスティングの仕組みについての紹介。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://qiita.com/af-dev-hub/items/6766e37657d2386f2853"&gt;Blazor (.NET 8) で CSS/JS のキャッシュバスティングを実装する方法（asp-append-version の代替） - Qiita&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="whats-new-with-coreclr-gc-handles-in.net-9-and.net-10"&gt;What's new with CoreCLR GC handles in .NET 9 and .NET 10&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://www.awise.us/2026/08/23/gc-handle.html"&gt;https://www.awise.us/2026/08/23/gc-handle.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 10 で追加された新しい GC ハンドルに関する型についての紹介。&lt;/p&gt;
-&lt;p&gt;記事では新しい型の紹介とパフォーマンスの比較や、内部的な実装について .NET 9 の弱いハンドルおよび 10 のクロスリファレンスハンドルを解説している。&lt;/p&gt;
-&lt;h3 id="garbage-collection-fundamentals-in.net-stack-heap-virtual-memory-mark-sweep-and-compact"&gt;Garbage Collection Fundamentals in .NET: Stack, Heap, Virtual Memory, Mark, Sweep, and Compact&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://ilovedotnet.org/blogs/garbage-collection-fundamentals-in-dotnet/"&gt;https://ilovedotnet.org/blogs/garbage-collection-fundamentals-in-dotnet/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GC の基本的な仕組みについて簡単に解説。&lt;/p&gt;
-&lt;h3 id="cli-dotnet-buildpublish"&gt;自作CLIから &lt;code&gt;dotnet build/publish&lt;/code&gt; を呼ぶとハングすることがあった&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://zenn.dev/nossa/articles/f59296fc82f82a"&gt;https://zenn.dev/nossa/articles/f59296fc82f82a&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;外部から &lt;code&gt;dotnet build&lt;/code&gt; や &lt;code&gt;dotnet publish&lt;/code&gt; を呼び出し、出力を待機しているとプロセスが終了した後も待機してしまう問題について。&lt;/p&gt;
-&lt;h3 id="net-11-preview-7breakcontinue"&gt;【.NET 11 Preview 7】ラベル付きbreakステートメントとcontinueステートメント&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://zenn.dev/prozolic/articles/2dd60938f787ad"&gt;https://zenn.dev/prozolic/articles/2dd60938f787ad&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 11 Preview 7 の C# 15 で追加されたラベル付き break ステートメントと continue ステートメントについて。&lt;/p&gt;
-&lt;h3 id="parsing-ip-addresses-in-c-at-crazy-speeds"&gt;Parsing IP addresses in C# at crazy speeds&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://lemire.me/blog/2026/08/19/parsing-ip-addresses-in-c-at-crazy-speeds/"&gt;https://lemire.me/blog/2026/08/19/parsing-ip-addresses-in-c-at-crazy-speeds/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;IP アドレスのパースを SIMD 命令で高速に行ってみるという話。&lt;/p&gt;
-&lt;h3 id="net-10-activitysamplingresult-propagationdata-why-recorded-turns-false"&gt;.NET 10 ActivitySamplingResult PropagationData: Why Recorded Turns False&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://dev.to/ssukhpinder/net-10-activitysamplingresult-propagationdata-why-recorded-turns-false-d1g"&gt;https://dev.to/ssukhpinder/net-10-activitysamplingresult-propagationdata-why-recorded-turns-false-d1g&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 10 の ActivitySamplingResult.PropagationData による挙動の変更について。&lt;/p&gt;
-&lt;h3 id="how-uno-platform-uses.net-mcp-and-ai-to-build-high-quality-apps.net-blog"&gt;How Uno Platform uses .NET, MCP, and AI to build high quality apps - .NET Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/how-uno-platform-uses-dotnet-mcp-ai-to-build-high-quality-apps/"&gt;https://devblogs.microsoft.com/dotnet/how-uno-platform-uses-dotnet-mcp-ai-to-build-high-quality-apps/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Uno Platform は高品質なアプリを作るために .NET、MCP、AI をどのように活用しているかについての紹介。&lt;/p&gt;
-&lt;h3 id="vslive-microsoft-hq-developer-takeaways-and-must-watch-sessions-visual-studio-blog"&gt;VSLive! &amp;#64; Microsoft HQ: Developer Takeaways and Must-Watch Sessions - Visual Studio Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/vslive-hq-content-sandiego-and-orlando-mentions/"&gt;https://devblogs.microsoft.com/visualstudio/vslive-hq-content-sandiego-and-orlando-mentions/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;7月に開催した VSLive!&amp;#64; Microsoft HQ 2026 のセッションのおさらいと、9月と11月に行われる VSLive! の案内。&lt;/p&gt;
-&lt;h3 id="net-11-qiita"&gt;.NET 11プレビューで見えてきた新機能をまとめてみる - Qiita&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://qiita.com/pmc-ko/items/f44d4e70ec0ac4a2257d"&gt;https://qiita.com/pmc-ko/items/f44d4e70ec0ac4a2257d&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 11 Preview 7 までに追加された新機能の簡単なまとめ。&lt;/p&gt;
-&lt;h3 id="the-visual-studio-debugger-agentic-workflow-gets-a-test-driven-upgrade-visual-studio-blog"&gt;The Visual Studio Debugger Agentic Workflow Gets a Test-Driven Upgrade - Visual Studio Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/the-visual-studio-debugger-agentic-workflow-gets-a-test-driven-upgrade/"&gt;https://devblogs.microsoft.com/visualstudio/the-visual-studio-debugger-agentic-workflow-gets-a-test-driven-upgrade/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Visual Studio のデバッガーエージェントワークフローにテスト駆動開発の導入したことについて。&lt;/p&gt;
-&lt;h3 id="wm_nchittestprintwindow"&gt;デスクトップに穴を開けたかった話 ― WM_NCHITTESTとPrintWindowで「絵を描く」方式にたどり着くまで&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://zenn.dev/da39nbv3/articles/bd1ed10009f9ac"&gt;https://zenn.dev/da39nbv3/articles/bd1ed10009f9ac&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ウィンドウの表示領域に穴をあけ、デスクトップを表示する方法についての解説。&lt;/p&gt;
-&lt;h3 id="introducing-shapeshift-declare-your-data-once-serialize-it-anywhere-jmpinline"&gt;Introducing ShapeShift: declare your data once, serialize it anywhere ? JMPInline&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://blog.nerdbank.net/2026/09/01/introducing-shapeshift-declare-your-data-once-serialize-it-anywhere/"&gt;https://blog.nerdbank.net/2026/09/01/introducing-shapeshift-declare-your-data-once-serialize-it-anywhere/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Rust の Serde のように定義を一度行うことで、複数のシリアライズ形式に対応できる仕組み ShapeShift を実装してみたという話。&lt;/p&gt;
 </content:encoded>
 			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
 		</item>
