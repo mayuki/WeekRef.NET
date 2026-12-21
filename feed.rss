@@ -6,8 +6,124 @@
 		<description>.NET 関連の情報をほぼ週刊配信</description>
 		<copyright>Copyright © Mayuki Sawatari &lt;mayuki@misuzilla.org&gt;</copyright>
 		<managingEditor>Mayuki Sawatari</managingEditor>
-		<pubDate>Mon, 07 Dec 2026 08:23:43 GMT</pubDate>
-		<lastBuildDate>Mon, 07 Dec 2026 08:23:43 GMT</lastBuildDate>
+		<pubDate>Mon, 21 Dec 2026 08:29:21 GMT</pubDate>
+		<lastBuildDate>Mon, 21 Dec 2026 08:29:21 GMT</lastBuildDate>
+		<item>
+			<title>2026-12-21: .NET 11.0.1 &amp; 10.0.16, OpenSilver 3.4, MonoGame v3.8.7-preview.1, IDecisionClient (Experimental)</title>
+			<link>https://weekref.net/2026/12/21/updates</link>
+			<description>.NET 関連の情報をほぼ週刊配信</description>
+			<author>Mayuki Sawatari</author>
+			<enclosure url="https://weekref.net/img/logo.png" length="0" type="image" />
+			<guid>https://weekref.net/2026/12/21/updates</guid>
+			<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;!--
+# yyyy-MM-dd
+## 主なトピックス
+## ヘッドライン
+## アーティクル、スライドなど
+## ライブラリ、リポジトリ、ツールなど
+## サイト、ドキュメントなど
+### ツイート
+## Deep Dive
+--&gt;
+&lt;h2 id="section"&gt;トピックス&lt;/h2&gt;
+&lt;h3 id="net-and.net-framework-december-2026-servicing-updates.net-blog"&gt;.NET and .NET Framework December 2026 servicing updates - .NET Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/"&gt;https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://piyolog.hatenadiary.jp/entry/2026/12/10/074352"&gt;ASP. NETの脆弱性 NemesIIS(CVE-2026-142748)についてまとめてみた - piyolog&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="introducing-opensilver-3.4-web-native-wpf-with-150-new-features"&gt;Introducing OpenSilver 3.4: Web-Native WPF, With 150+ New Features&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://opensilver.net/announcements/3-4/"&gt;https://opensilver.net/announcements/3-4/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="build-a-monogame-game-for-the-web-monogame"&gt;Build a MonoGame game for the web | MonoGame&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://docs.monogame.net/articles/getting_started/web.html"&gt;https://docs.monogame.net/articles/getting_started/web.html&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/MonoGame/MonoGame/releases/tag/v3.8.7-preview.1"&gt;Release MonoGame v3.8.7-preview.1 · MonoGame/MonoGame&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in.net.net-blog"&gt;Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET - .NET Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/"&gt;https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview/&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="section-1"&gt;アーティクル、スライドなど&lt;/h2&gt;
+&lt;h3 id="net-11blazor-aiollama"&gt;.NET 11の新しいBlazor AIコンポーネントとOllamaでチャット画面を作る&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/wkznyt/articles/e30295ad331017"&gt;https://zenn.dev/wkznyt/articles/e30295ad331017&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-15-closed-qiita"&gt;C# 15 の closed 修飾子の仕組みを覗いてみた - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/kuto110/items/7361e9d1fc8bd6007801"&gt;https://qiita.com/kuto110/items/7361e9d1fc8bd6007801&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="aspirewebapidbopentelemetry"&gt;Aspireが便利すぎる。WebもAPIもDBもまとめて起動して、OpenTelemetryで中まで見える&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/mogami/articles/aspire-opentelemetry"&gt;https://zenn.dev/mogami/articles/aspire-opentelemetry&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="unity-c.net"&gt;Unity エンジニアがチラ裏スクリプトこそ C#/.NET で書くべき理由&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/matsuataru/articles/csharp_script_for_unity_engineer_adcale_2026"&gt;https://zenn.dev/matsuataru/articles/csharp_script_for_unity_engineer_adcale_2026&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="ctidbef-core"&gt;C#からTiDBを使う。EF Coreでつないで、ベクトル検索で「ペット」から「三毛猫」を見つける&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/mogami/articles/dotnet-tidb-vector-memory"&gt;https://zenn.dev/mogami/articles/dotnet-tidb-vector-memory&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="aipcollamagemma-4crag"&gt;社外に出さないAIを自分のPCに作る：Ollama×Gemma 4をC#から呼び、社内RAGまで&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/mono_io/articles/bd10bd448ddef2"&gt;https://zenn.dev/mono_io/articles/bd10bd448ddef2&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="foundry-local-windows"&gt;Foundry Localで英語の講演を端末の中だけで日本語字幕にする - Windows編&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/miyaura/articles/foundrylocal-caption-part1-windows-d5820978daebf2"&gt;https://zenn.dev/miyaura/articles/foundrylocal-caption-part1-windows-d5820978daebf2&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="conenotemarkdown-officeimo.onenote.onepkg-qiita"&gt;C#でOneNoteのノートブックをMarkdownに変換した ― OfficeIMO.OneNoteと、日本語名の.onepkgでハマった話 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/flying-YT/items/555c609410d1a3f645bf"&gt;https://qiita.com/flying-YT/items/555c609410d1a3f645bf&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="brainfuck-esolang-net-mcp-v4.0.0"&gt;Brainfuck (Esolang-NET) MCP v4.0.0で実行・ステップデバッグを試す&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/juners/articles/490c83724d5173"&gt;https://zenn.dev/juners/articles/490c83724d5173&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="netideriderc-15-qiita"&gt;「非商用利用は無料」になった.NETのIDE「Rider」でC# 15を試す - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/RyotaMurohoshi/items/a271aaaf8c0a861c6582"&gt;https://qiita.com/RyotaMurohoshi/items/a271aaaf8c0a861c6582&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="netnative-aotdoany.ioblog"&gt;ブログを.NET(Native AOT)に移してdoany.io/blog/にまとめた&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/5y/articles/blog-on-dotnet"&gt;https://zenn.dev/5y/articles/blog-on-dotnet&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="qiita"&gt;ブドウ - イチゴ = 2 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/dice00580572/items/ab580fb7acff473925d3"&gt;https://qiita.com/dice00580572/items/ab580fb7acff473925d3&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-14"&gt;C#での再帰／余再帰の書き方いろいろ ー その1：名前付き再帰／全4回&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/kcampari01/articles/fb9ac3c2c15e46"&gt;https://zenn.dev/kcampari01/articles/fb9ac3c2c15e46&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="vb.netblazor-qiita"&gt;VB.NETだってBlazorできる！ - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/nekohei/items/d6da8d1e34e35261177d"&gt;https://qiita.com/nekohei/items/d6da8d1e34e35261177d&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="cunion-qiita"&gt;C#に共用体(Union)が来るぞ!!! - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/block/items/c6b0518ca943e748c9e7"&gt;https://qiita.com/block/items/c6b0518ca943e748c9e7&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="visual-studio-csharpier-qiita"&gt;Visual Studio で CSharpier を保存時に効かせる: グローバル/ローカル/除外の使い分け - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/sw_ms/items/41d1e7527a37336606cb"&gt;https://qiita.com/sw_ms/items/41d1e7527a37336606cb&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="ai-qiita"&gt;AIでコードの手書きが減ったのでいっそ閲覧専用の軽量自作エディタを作ってみた話 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/Haru184/items/edb113a659e87804dfe6"&gt;https://qiita.com/Haru184/items/edb113a659e87804dfe6&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c.gitignore-qiita"&gt;C#で.gitignoreっぽい除外パターンを自作した ― ワイルドカード・パス指定・否定パターン - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/flying-YT/items/f9c635213302282cdf58"&gt;https://qiita.com/flying-YT/items/f9c635213302282cdf58&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="hot-reloading-a-vlc-plugin-during-playback-martin-finkel"&gt;Hot reloading a VLC plugin during playback - Martin Finkel&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://martinfinkel.com/blog/hot-reload-vlc-plugin/"&gt;https://martinfinkel.com/blog/hot-reload-vlc-plugin/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="anticipating-complexity-without-overengineering-your.net-applications-visual-studio-blog"&gt;Anticipating complexity without overengineering your .NET applications - Visual Studio Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/"&gt;https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="win32api-wm_copydata-qiita"&gt;[Win32API] WM_COPYDATAを用いたプロセス間通信 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/kariyan/items/8c7c473a3871fc97acf4"&gt;https://qiita.com/kariyan/items/8c7c473a3871fc97acf4&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="switch-2-prowindowsbleoss.net-10"&gt;Switch 2 ProコントローラーをWindowsで無線BLE接続するOSSブリッジを.NET 10で作った&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/liqiorg/articles/860ee4dbd7e515"&gt;https://zenn.dev/liqiorg/articles/860ee4dbd7e515&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="serve-open-models-with-vllm.net-and-aspire.net-blog"&gt;Serve open models with vLLM, .NET, and Aspire - .NET Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/"&gt;https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="asp.net-core-azure-qiita"&gt;「量子が来たら」から「今やる」へ：ASP.NET Core × Azure の耐量子暗号チェックリスト - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/syantien/items/053d7c2287d1e13786cc"&gt;https://qiita.com/syantien/items/053d7c2287d1e13786cc&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="ccuda-crtx-3070-ti4009.2aotg-qiita"&gt;3.1415926535…落ち着け、C#を書けばCUDA C++が出てくる。RTX 3070 Tiで円周率400万桁を9.2秒で計算するAOTトランスパイラ「G#」を作って無料公開した - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/kassyi/items/134878b821ca6f490179"&gt;https://qiita.com/kassyi/items/134878b821ca6f490179&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="blazor-qiita"&gt;Blazorチャットアプリの年次更新 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/tomokusaba/items/723cbfc95cafdeaf6ecb"&gt;https://qiita.com/tomokusaba/items/723cbfc95cafdeaf6ecb&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="add-semantic-search-to-jellyfin-with-the.net-ai-stack.net-blog"&gt;Add semantic search to Jellyfin with the .NET AI stack - .NET Blog&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/"&gt;https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack/&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="crune-kanjivariants.net-11-qiita"&gt;C#のRuneは何のためにある？ KanjiVariantsの実装から学ぶ.NET 11の新機能 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/k-kobayashi/items/846ab0bfb7d86a362d74"&gt;https://qiita.com/k-kobayashi/items/846ab0bfb7d86a362d74&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c.net-8-wpf-winshifts-wh_keyboard_ll-snipping-tool-qiita"&gt;C# (.NET 8 / WPF) で Win+Shift+S を WH_KEYBOARD_LL フックし、Snipping Tool の遅延と自動保存ゴミを解消した設計メモ - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/poron2356/items/b96d343521b26849b86d"&gt;https://qiita.com/poron2356/items/b96d343521b26849b86d&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="tsf4-preview-api-nyaruru"&gt;作って学ぶ TSF4 Preview API - NyaRuRuが地球にいたころ&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://nyaruru.hatenablog.com/entry/2026/12/15/191851"&gt;https://nyaruru.hatenablog.com/entry/2026/12/15/191851&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="c-object.net-gc"&gt;C# の object に不正な参照を格納したときの .NET GC の挙動&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/aakei/articles/dotnet-invalid-object-reference"&gt;https://zenn.dev/aakei/articles/dotnet-invalid-object-reference&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="a-headless-browser-written-in.net-gerald-barre"&gt;A headless browser written in .NET - Gérald Barré&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm"&gt;https://www.meziantou.net/exploring-meziantou-framework-running-a-browser-engine-in-dotnet.htm&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="qrqr-tech.guitarrapc.com"&gt;QRコードライブラリを作っていたらQRコードマニアになっていた話 - tech.guitarrapc.cóm&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://tech.guitarrapc.com/entry/2026/12/15/235900"&gt;https://tech.guitarrapc.com/entry/2026/12/15/235900&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="netclassstruct"&gt;【.NET】参照型（class）から値型（struct）へ変更は色々と考える&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://zenn.dev/prozolic/articles/f14e643a0fd3bb"&gt;https://zenn.dev/prozolic/articles/f14e643a0fd3bb&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="aot-dnx-rid-qiita"&gt;AOT までやってるのに dnx が RID 別パッケージを選んでいなかった話 - Qiita&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://qiita.com/juner/items/b9a8c539ec9fb394c146"&gt;https://qiita.com/juner/items/b9a8c539ec9fb394c146&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="section-2"&gt;ライブラリ、リポジトリ、ツールなど&lt;/h2&gt;
+&lt;h3 id="mayukirulidot-run-linux-and-dockerless-oci-containers-natively-on.net-runtime"&gt;mayuki/Rulidot: Run Linux and Dockerless OCI containers natively on .NET Runtime.&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://github.com/mayuki/Rulidot"&gt;https://github.com/mayuki/Rulidot&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id="guitarrapccs-linux-a-linux-machine-inside-a.net-process-a-real-linux-kernel-translated-to-c-that-runs-linux-programs-and-oci-container-images-with-no-daemon-root-hypervisor"&gt;guitarrapc/cs-linux: A Linux machine inside a .NET process: a real Linux kernel translated to C# that runs Linux programs and OCI container images, with no daemon, root, hypervisor&lt;/h3&gt;
+&lt;p&gt;&lt;a href="https://github.com/guitarrapc/cs-linux"&gt;https://github.com/guitarrapc/cs-linux&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="section-3"&gt;ツイート&lt;/h2&gt;
+&lt;!-- https://x.com/sebastienros/status/2134002626236989802?a=QwE4cjyf4c6CcCRUJfc&amp;s=12 --&gt;
+&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;Ever wanted to be able to generate native code from .NET apps like V8 does, even in nativeaot apps? MicroJit is an embeddable compiler backend, all in C#, no native dependencies, targets arm64 and x86/64, generates code in micro-seconds.&lt;a href="https://t.co/h5hkUI0EP4"&gt;https://t.co/h5hkUI0EP4&lt;/a&gt;&lt;/p&gt;&amp;mdash; Sébastien Ros (&amp;#64;sebastienros) &lt;a href="https://x.com/sebastienros/status/2134002626236989802?ref_src=twsrc%5Etfw"&gt;December 18, 2026&lt;/a&gt;&lt;/blockquote&gt;
+&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
+</content:encoded>
+			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
+		</item>
 		<item>
 			<title>2026-12-07: MessagePack-CSharp v4.0.0, SqlClient Data Provider for SQL Server v8.0.0</title>
 			<link>https://weekref.net/2026/12/07/updates</link>
@@ -970,186 +1086,6 @@
 &lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
 &lt;!-- https://x.com/_h0x0d_/status/2099943679402058042?s=12 --&gt;
 &lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;if you have too many .NET runtimes/sdks/targetpacks installed, run &amp;quot;dnim-win-x64 uninstall --sp eol&amp;quot; to get rid of all the old ones 🤓&lt;a href="https://t.co/xpsHoh4lYd"&gt;https://t.co/xpsHoh4lYd&lt;/a&gt;&lt;/p&gt;&amp;mdash; WalkingCat (&amp;#64;_h0x0d_) &lt;a href="https://x.com/_h0x0d_/status/2099943679402058042?ref_src=twsrc%5Etfw"&gt;September 15, 2026&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
-</content:encoded>
-			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
-		</item>
-		<item>
-			<title>2026-09-10: .NET 10.0.12 &amp; 9.0.20 &amp; 8.0.31, .NET 11 Release Candidate 1, VS Codeの物語</title>
-			<link>https://weekref.net/2026/09/10/updates</link>
-			<description>.NET 関連の情報をほぼ週刊配信</description>
-			<author>Mayuki Sawatari</author>
-			<enclosure url="https://weekref.net/img/logo.png" length="0" type="image" />
-			<guid>https://weekref.net/2026/09/10/updates</guid>
-			<pubDate>Thu, 10 Sep 2026 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;!--
-# yyyy-MM-dd
-## 主なトピックス
-## ヘッドライン
-## アーティクル、スライドなど
-## ライブラリ、リポジトリ、ツールなど
-## サイト、ドキュメントなど
-### ツイート
-## Deep Dive
---&gt;
-&lt;h2 id="section"&gt;トピックス&lt;/h2&gt;
-&lt;h3 id="net-and.net-framework-september-2026-servicing-releases-updates.net-blog"&gt;.NET and .NET Framework September 2026 servicing releases updates - .NET Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-september-2026-servicing-updates/"&gt;https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-september-2026-servicing-updates/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;2026年9月の .NET と .NET Framework のサービスリリース。このリリースでは7件の脆弱性の修正と、いくつかの不具合修正が含まれている。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69805"&gt;CVE-2026-69805&lt;/a&gt; - .NET Elevation of Privilege Vulnerability&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-71328"&gt;CVE-2026-71328&lt;/a&gt; - .NET and Visual Studio Remote Code Execution Vulnerability&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69522"&gt;CVE-2026-69522&lt;/a&gt; - .NET and Visual Studio Remote Code Execution Vulnerability (.NET および .NET Framework)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69304"&gt;CVE-2026-69304&lt;/a&gt; - ASP.NET Core Denial of Service Vulnerability&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58649"&gt;CVE-2026-58649&lt;/a&gt; - .NET Information Disclosure Vulnerability&lt;/li&gt;
-&lt;li&gt;CVE-2026-66822 - (詳細ページ未公開)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69806"&gt;CVE-2026-69806&lt;/a&gt; - .NET Elevation of Privilege Vulnerability&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="announcing.net-11-release-candidate-1.net-blog"&gt;Announcing .NET 11 Release Candidate 1 - .NET Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-11-rc-1/"&gt;https://devblogs.microsoft.com/dotnet/dotnet-11-rc-1/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET 11 Release Candidate 1 が公開された。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;ライブラリー
-&lt;ul&gt;
-&lt;li&gt;プロセスのシグナルと終了ステータスの調査&lt;/li&gt;
-&lt;li&gt;実験的な呼び出し元駆動の TLS セッション&lt;/li&gt;
-&lt;li&gt;Linux 上での DNS レコードの解決&lt;/li&gt;
-&lt;li&gt;新しい数値型とバイナリスキーマの JSON サポート&lt;/li&gt;
-&lt;li&gt;JSON での closed-type ポリフォーフィズムと union のサポート&lt;/li&gt;
-&lt;li&gt;非同期オプション検証&lt;/li&gt;
-&lt;li&gt;Span からの BitArray 構築&lt;/li&gt;
-&lt;li&gt;圧縮エンコーダー/デコーダーの再利用&lt;/li&gt;
-&lt;li&gt;Unix 上での TLS チャンネルバインディング&lt;/li&gt;
-&lt;li&gt;Apple プラットフォーム上での認証付き暗号の高速化&lt;/li&gt;
-&lt;li&gt;AES Key Wrap サポート&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;ランタイム
-&lt;ul&gt;
-&lt;li&gt;Unix でのインプロセスクラッシュレポート&lt;/li&gt;
-&lt;li&gt;FP16 ハードウェアインストラクションを使用した Half の操作&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;SDK
-&lt;ul&gt;
-&lt;li&gt;モバイルアプリケーションの &lt;code&gt;dotnet test&lt;/code&gt; 改善&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;dotnet test&lt;/code&gt; への実行レベルコントロールと結果レイアウトの追加&lt;/li&gt;
-&lt;li&gt;コンテナーパブリッシュにおける再生成可能なイメージと冗長なアップロードのスキップ&lt;/li&gt;
-&lt;li&gt;ファイルベースプログラムの Native AOT での再利用とフォーマットのサポートを追加&lt;/li&gt;
-&lt;li&gt;&lt;code&gt;dotnet format&lt;/code&gt; の構成探索を含まれるファイルに限定&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;MSBuild
-&lt;ul&gt;
-&lt;li&gt;tar アーカイブの作成と展開&lt;/li&gt;
-&lt;li&gt;ビルドツールへのアイテムグロブパターンの公開&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;NuGet
-&lt;ul&gt;
-&lt;li&gt;pack　の既存のプロジェクト評価の再利用&lt;/li&gt;
-&lt;li&gt;脆弱性のあるパッケージアップデートは警告をエラーとして扱えるように&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;C#
-&lt;ul&gt;
-&lt;li&gt;C# 15 の union やその他言語機能の安定化&lt;/li&gt;
-&lt;li&gt;Unsafe Evolution の改善&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;F#
-&lt;ul&gt;
-&lt;li&gt;レコードスプレッド&lt;/li&gt;
-&lt;li&gt;レコードコンストラクター&lt;/li&gt;
-&lt;li&gt;delegate の直接構築&lt;/li&gt;
-&lt;li&gt;効果的な補完文字列&lt;/li&gt;
-&lt;li&gt;リフレクションフリーなレコードと union フォーマット&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;ASP.NET Core
-&lt;ul&gt;
-&lt;li&gt;SignalR 認証更新 API の決定&lt;/li&gt;
-&lt;li&gt;SignalR TypeScript クライアントの認証更新サポート&lt;/li&gt;
-&lt;li&gt;Blazor サーバーの認証更新後の回線更新&lt;/li&gt;
-&lt;li&gt;OpenAPI の非推奨 API の繁栄&lt;/li&gt;
-&lt;li&gt;ビルド時 OpenAPI 環境の選択&lt;/li&gt;
-&lt;li&gt;TLS チャンネルバインディングを使用した Negotiate 認証&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;.NET MAUI
-&lt;ul&gt;
-&lt;li&gt;テスト&lt;/li&gt;
-&lt;li&gt;コントロール&lt;/li&gt;
-&lt;li&gt;プラットフォーム機能&lt;/li&gt;
-&lt;li&gt;XAML&lt;/li&gt;
-&lt;li&gt;.NET for Android&lt;/li&gt;
-&lt;li&gt;Apple プラットフォーム (.NET for iOS, Mac Catalyst, macOS)&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;Windows Forms
-&lt;ul&gt;
-&lt;li&gt;キオスク風体験の管理&lt;/li&gt;
-&lt;li&gt;RC 1 に向けたモダンなビジュアルスタイルの安定化&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="vs-code-youtube"&gt;VS Codeの物語 | 公式ドキュメンタリー - YouTube&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=kHL3XzjpT5w"&gt;https://www.youtube.com/watch?v=kHL3XzjpT5w&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Visual Studio Code の公式ドキュメンタリーが YouTube で公開された。&lt;/p&gt;
-&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/kHL3XzjpT5w?si=DVBeGBlfIpOk15LK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
-&lt;!-- https://x.com/code/status/2096000043690115423?s=12&amp;t=ggvrrZ7oLogHyNoIGNgjbw --&gt;
-&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;🎬 The Story of VS Code is out now!&lt;br&gt;&lt;br&gt;From the first prototypes to the future of coding, discover the story behind VS Code. Watch now, and as always, happy coding! 💙&lt;a href="https://t.co/Q7cZIVj0d0"&gt;https://t.co/Q7cZIVj0d0&lt;/a&gt;&lt;/p&gt;&amp;mdash; Visual Studio Code (&amp;#64;code) &lt;a href="https://x.com/code/status/2096000043690115423?ref_src=twsrc%5Etfw"&gt;September 4, 2026&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.publickey1.jp/blog/26/vs_codethe_story_of_vs_codeyoutubeibmmsvs_code.html"&gt;VS Code誕生から現在までの物語「The Story of VS Code」YouTubeで公開。作者のエリック・ガンマ氏はなぜIBMからMSへ移籍してVS Codeを作ることになったか&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="announcing-project-zenith-the-ready-to-code-windows-experience-on-developer-class-devices"&gt;Announcing Project Zenith: The ready-to-code Windows experience on developer-class devices&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://blogs.windows.com/windowsdeveloper/2026/09/04/announcing-project-zenith-the-ready-to-code-windows-experience/"&gt;https://blogs.windows.com/windowsdeveloper/2026/09/04/announcing-project-zenith-the-ready-to-code-windows-experience/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;開発者向けのデバイス構成として Project Zenith が発表された。&lt;/p&gt;
-&lt;p&gt;Project Zenith は 64GB 以上のユニファイドメモリー、250GB/s 以上のメモリー帯域を備えた PC に Visual
-Studio Code や各種言語/ランタイムなどがインストールされたあらかじめ開発者向けに構成された Windows 11 をインストールした一式。まずは AMD の Ryzen AI Halo 搭載のデバイスが今後数か月で提供される。&lt;/p&gt;
-&lt;h2 id="section-1"&gt;リリース&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/microsoft/CsWin32"&gt;microsoft/CsWin32&lt;/a&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/microsoft/CsWin32/releases/tag/untagged-ba220eb6b8235989a129"&gt;untagged-ba220eb6b8235989a129&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="section-2"&gt;アーティクル、スライドなど&lt;/h2&gt;
-&lt;h3 id="test-what-you-ship-mstest-and-native-aot.net-blog"&gt;Test what you ship: MSTest and Native AOT - .NET Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/mstest-source-generation/"&gt;https://devblogs.microsoft.com/dotnet/mstest-source-generation/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;MSTest と Native AOT の組み合わせでのテストについて。&lt;/p&gt;
-&lt;h3 id="adding-full-text-search-to-blazor-webassembly-with-pagefind-david-pine-ievangelist"&gt;Adding Full-Text Search to Blazor WebAssembly with Pagefind - David Pine | &amp;#64;IEvangelist&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://davidpine.dev/posts/pagefind-blazor-webassembly/"&gt;https://davidpine.dev/posts/pagefind-blazor-webassembly/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Pagefind を Blazor WebAssembly アプリに組み込んでフルテキスト検索を実現する方法について。&lt;/p&gt;
-&lt;h3 id="worse-is-better-c-versus-f"&gt;Worse is better: C# versus F#&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://blog.ploeh.dk/2026/09/08/worse-is-better-c-versus-f/"&gt;https://blog.ploeh.dk/2026/09/08/worse-is-better-c-versus-f/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;F# は C# より人気がないが優れているかという主張。&lt;/p&gt;
-&lt;h3 id="why-rider-and-resharper-were-slow-to-start-and-how-microsoft-helped-fix-the-problem-the-jetbrains-blog"&gt;Why Rider and ReSharper Were Slow to Start, and How Microsoft Helped Fix the Problem - The JetBrains Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://blog.jetbrains.com/dotnet/2026/09/09/why-rider-and-resharper-were-slow-to-start-and-how-microsoft-helped-fix-the-problem/"&gt;https://blog.jetbrains.com/dotnet/2026/09/09/why-rider-and-resharper-were-slow-to-start-and-how-microsoft-helped-fix-the-problem/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ReSharper が Out-of-Process で動作するようになった時、Visual Studio の起動が遅くなったことから調査を始め、様々な IDE などの起動時間を調査した結果 Microsoft Defender が原因であることから Microsoft と協力して改善したという話。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/JetBrains/defender_performance_tool"&gt;JetBrains/defender_performance_tool: Real-time Microsoft Defender scan performance monitor&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id="file-based-apps"&gt;File-based appsで検証コードを書く&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://zenn.dev/litharge/articles/afdbba9d88239d"&gt;https://zenn.dev/litharge/articles/afdbba9d88239d&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ファイルベースアプリで BenchmarkDotNet や TUnit を使った検証用のコードを書くことについて。&lt;/p&gt;
-&lt;h3 id="today-i-will.find-hidden-latency-across-a-distributed.net-application-visual-studio-blog"&gt;Today I will... find hidden latency across a distributed .NET application - Visual Studio Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/today-i-will-find-hidden-latency-across-a-distributed-net-application/"&gt;https://devblogs.microsoft.com/visualstudio/today-i-will-find-hidden-latency-across-a-distributed-net-application/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Blazor/Aspire での分散アプリケーションのパフォーマンス問題を調査する、サンプルプロジェクトでのステップバイステップ。&lt;/p&gt;
-&lt;h3 id="net-conf-2026-community-days-call-for-presenters-is-open.net-blog"&gt;.NET Conf 2026 Community Days Call for Presenters Is Open - .NET Blog&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-conf-2026-community-days-call-for-presenters/"&gt;https://devblogs.microsoft.com/dotnet/dotnet-conf-2026-community-days-call-for-presenters/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;.NET Conf 2026 Community Days の発表者募集開始のお知らせ。&lt;/p&gt;
-&lt;h3 id="my-oss-projects-anglesharp"&gt;My OSS Projects: AngleSharp&lt;/h3&gt;
-&lt;p&gt;&lt;a href="https://dev.to/florianrappl/my-oss-projects-anglesharp-3b8j"&gt;https://dev.to/florianrappl/my-oss-projects-anglesharp-3b8j&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AngleSharp の作者による振り返り。AngleSharp の開発の経緯、現在、まだ達成していないことなど。&lt;/p&gt;
-&lt;h3 id="section-3"&gt;ツイート&lt;/h3&gt;
-&lt;!-- https://x.com/madskristensen/status/2097451264078716963?s=12 --&gt;
-&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;The new Visual Studio 2026 Insiders release is full of awesome stuff. Check it out! &lt;a href="https://t.co/GGBmsLyVhv"&gt;https://t.co/GGBmsLyVhv&lt;/a&gt;&lt;/p&gt;&amp;mdash; Mads Kristensen (&amp;#64;madskristensen) &lt;a href="https://x.com/madskristensen/status/2097451264078716963?ref_src=twsrc%5Etfw"&gt;September 8, 2026&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
-&lt;!-- https://x.com/madskristensen/status/2095927585435963639?s=12&amp;t=ggvrrZ7oLogHyNoIGNgjbw --&gt;
-&lt;blockquote class="twitter-tweet"&gt;&lt;p lang="en" dir="ltr"&gt;A short while back, I asked what kind of tweaks and updates you&amp;#39;d like to see in Visual Studio. This is one of those that just landed. &lt;a href="https://t.co/2sjhExchZy"&gt;pic.twitter.com/2sjhExchZy&lt;/a&gt;&lt;/p&gt;&amp;mdash; Mads Kristensen (&amp;#64;madskristensen) &lt;a href="https://x.com/madskristensen/status/2095927585435963639?ref_src=twsrc%5Etfw"&gt;September 4, 2026&lt;/a&gt;&lt;/blockquote&gt;
 &lt;script async src="https://platform.x.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;
 </content:encoded>
 			<comments xmlns="http://purl.org/rss/1.0/modules/slash/">0</comments>
